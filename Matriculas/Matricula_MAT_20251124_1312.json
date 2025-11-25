@@ -1,0 +1,23 @@
+{
+  "NumeroMatricula": "MAT-20251124-1312",
+  "FechaMatricula": "2025-11-24T21:23:37.0273286-05:00",
+  "Estudiante": {
+    "DocumentoIdentidad": "1142915434",
+    "TipoDocumento": "CC",
+    "Nombres": "Andres",
+    "Apellidos": "narvaez",
+    "FechaNacimiento": "2006-09-14T00:00:00",
+    "Email": "andres@gmail.com",
+    "Telefono": "1232123",
+    "Direccion": "sabaneta"
+  },
+  "Programa": {
+    "Codigo": "3144585",
+    "Nombre": "adso",
+    "Nivel": "Tecnologo",
+    "DuracionMeses": 0,
+    "Modalidad": "virtual"
+  },
+  "PeriodoAcademico": "20025-1",
+  "Estado": "Activa"
+}
