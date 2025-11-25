@@ -42,3 +42,4 @@ D:\ADSO\c#\ProyectoSena2025Web\obj\Debug\net8.0\refint\SistemaMatriculas.dll
 D:\ADSO\c#\ProyectoSena2025Web\obj\Debug\net8.0\SistemaMatriculas.pdb
 D:\ADSO\c#\ProyectoSena2025Web\obj\Debug\net8.0\SistemaMatriculas.genruntimeconfig.cache
 D:\ADSO\c#\ProyectoSena2025Web\obj\Debug\net8.0\ref\SistemaMatriculas.dll
+D:\ADSO\c#\ProyectoSena2025Web\obj\Debug\net8.0\SistemaMatriculas.sourcelink.json

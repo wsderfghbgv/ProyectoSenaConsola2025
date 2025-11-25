@@ -1,0 +1,23 @@
+{
+  "NumeroMatricula": "MAT-20251125-3903",
+  "FechaMatricula": "2025-11-25T12:32:39.4158787-05:00",
+  "Estudiante": {
+    "DocumentoIdentidad": "13212321",
+    "TipoDocumento": "CC",
+    "Nombres": "andres",
+    "Apellidos": "david",
+    "FechaNacimiento": "2009-09-12T00:00:00",
+    "Email": "andrs@gmail",
+    "Telefono": "12323",
+    "Direccion": "sabantea"
+  },
+  "Programa": {
+    "Codigo": "1232123e",
+    "Nombre": "adso",
+    "Nivel": "tecnologo",
+    "DuracionMeses": 24,
+    "Modalidad": "presencial"
+  },
+  "PeriodoAcademico": "2025-1",
+  "Estado": "Activa"
+}
