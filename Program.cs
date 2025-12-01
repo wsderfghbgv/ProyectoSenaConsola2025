@@ -3,8 +3,19 @@ using SistemaMatriculas.Services;
 
 namespace SistemaMatriculas;
 
+/// <summary>
+/// Clase principal del Sistema de Matrículas.
+/// Punto de entrada de la aplicación que coordina el proceso de registro de matrículas,
+/// captura de datos, generación de archivos JSON y PDF.
+/// </summary>
 class Program
 {
+    /// <summary>
+    /// Método principal de entrada de la aplicación.
+    /// Coordina el flujo completo del sistema de matrículas incluyendo:
+    /// captura de datos, validación, generación de archivos JSON y PDF.
+    /// </summary>
+    /// <param name="args">Argumentos de línea de comandos (no utilizados actualmente).</param>
     static void Main(string[] args)
     {
         var formularioService = new FormularioService();

@@ -5,8 +5,30 @@ using SistemaMatriculas.Models;
 
 namespace SistemaMatriculas.Services;
 
+/// <summary>
+/// Servicio encargado de la generación de documentos PDF profesionales para matrículas.
+/// Utiliza la biblioteca QuestPDF para crear documentos PDF con formato estructurado,
+/// incluyendo información de la matrícula, datos del estudiante y programa académico.
+/// </summary>
 public class PdfService
 {
+    /// <summary>
+    /// Genera un documento PDF profesional con toda la información de una matrícula.
+    /// El PDF incluye:
+    /// - Información de la matrícula (número, fecha, estado, período)
+    /// - Datos completos del estudiante
+    /// - Información del programa académico
+    /// - Encabezado y pie de página con formato profesional
+    /// </summary>
+    /// <param name="matricula">
+    /// Objeto <see cref="Matricula"/> del cual se generará el documento PDF.
+    /// </param>
+    /// <param name="rutaArchivo">
+    /// Ruta completa del archivo donde se guardará el PDF generado.
+    /// </param>
+    /// <exception cref="Exception">
+    /// Se lanza cuando ocurre un error durante la generación o guardado del PDF.
+    /// </exception>
     public void GenerarPdf(Matricula matricula, string rutaArchivo)
     {
         try
